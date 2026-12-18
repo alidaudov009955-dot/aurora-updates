@@ -1,7 +1,7 @@
 {
-  "versionCode": 62,
-  "versionName": "0.7.39",
-  "apkUrl": "https://github.com/alidaudov009955-dot/aurora-updates/releases/download/v0.7.39/Aurora-Home-0.7.39.apk",
-  "sha256": "1a0969cb7fc62b625380696a69b1f24c56f04526659d138419a0caa78e43608c",
-  "notes": "Погода, ТВ-каналы с жанрами, USB-накопители и подсказка об отключении автозапуска PatchWall."
+  "versionCode": 84,
+  "versionName": "0.7.61",
+  "apkUrl": "https://github.com/alidaudov009955-dot/aurora-updates/releases/download/v0.7.61/Aurora-Home-0.7.61.apk",
+  "sha256": "5fdb01d394cd63b1937a97392f7d3b3f0751315e19d6a469ffb3e1275c47eb5d",
+  "notes": "Недавние приложения, живые обои, смена фона по таймеру, новые шрифты и цвета часов. Интерактивное знакомство показывается один раз. Повторный запуск — в разделе «О приложении»."
 }
